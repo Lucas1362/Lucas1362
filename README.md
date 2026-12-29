@@ -1,39 +1,56 @@
-## Lucas Tenorio
+# Olá, eu sou o Jamerson Lucas 👋
 
-**`Analista de Dados`**
+**Desenvolvedor Júnior | Python • Java (Spring Boot) • Análise de Dados • IA aplicada**
 
-Sou formado em Análise e Desenvolvimento de Sistemas pela UNIASSELVI, pós-graduando em Sistemas Java, e estudante de Engenharia de Alimentos pela UFAPE, com formação técnica em Redes de Computadores. Tenho interesse especial por análise de dados, desenvolvimento de software e soluções inovadoras em TI. Possuo experiência como monitor acadêmico de Java e Python, além de boa familiaridade com ferramentas Microsoft e conhecimentos em infraestrutura de redes. Busco oportunidades onde eu possa aplicar essa combinação de saberes para resolver problemas reais, colaborar em projetos desafiadores e crescer como profissional na área de tecnologia.
-  
+Formado em **Análise e Desenvolvimento de Sistemas** (UNIASSELVI), pós-graduando em **Desenvolvimento de Sistemas com Java** e graduando em **Engenharia de Alimentos** (UFAPE). Atuo desde 2025 como **Monitor de Introdução à Programação na UFAPE** (Python e Java), apoiando estudantes nos fundamentos de algoritmos, lógica, depuração de código e automação — trabalho apresentado no **V CID (2025)** e **VI CID (2026)**.
+
+Acredito em construir software útil com **fundamentos sólidos da linguagem** combinados ao uso inteligente de **Inteligência Artificial** como acelerador de produtividade.
+
 <p align="left">
+  <a href="https://www.linkedin.com/in/jamersonlucas/">
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:jamersontenoriopro@gmail.com">
+    <img alt="Email" src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
   <a href="https://github.com/Lucas1362?tab=repositories&sort=stargazers">
-    <img alt="Total de estrelas" title="Total de estrelas GitHub" src="https://custom-icon-badges.demolab.com/github/stars/Lucas1362?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas" />
-  </a>
-  <a href="https://github.com/Lucas1362?tab=followers">
-    <img alt="Seguidores" title="Me siga no GitHub" src="https://custom-icon-badges.demolab.com/github/followers/Lucas1362?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white" />
+    <img alt="Total de estrelas" src="https://custom-icon-badges.demolab.com/github/stars/Lucas1362?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas" />
   </a>
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias 
+### Projetos em Destaque
+
+| Projeto | O que resolve | Stack |
+| --- | --- | --- |
+| **[NutriAudit AI (`rotulagemProjeto`)](https://github.com/Lucas1362/rotulagemProjeto)** | Auditoria automatizada de rótulos nutricionais conforme normas da ANVISA (RDC 429/2020 e IN 75/2020) com extração estruturada por IA | Python, Streamlit, Google Gemini API, Pydantic, SQLAlchemy, SQLite |
+| **[DataPolisher](https://github.com/Lucas1362/DataPolisher)** | Aplicação desktop para higienização, padronização e tratamento visual de bases de dados com histórico Undo | Python, Pandas, Flet |
+| **[Nexus Desk](https://github.com/Lucas1362/nexus-desk)** | Sistema full-stack de gestão de chamados técnicos com quadro Kanban, visualização em planilha e API REST | Node.js, Express, SQLite, HTML/CSS/JS |
+| **[Sistema de Gestão de Estacionamento](https://github.com/Lucas1362/Sistema-de-gest-o-de-estacionamento)** | Sistema desktop para controle de entrada, saída, vagas e pagamentos estruturado em POO | Java, POO |
+
+---
+
+### Stack Principal
 
 <p align="left">
-  <img alt="HTML" title="HTML" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS" title="CSS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-  <img alt="Java" title="Java" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
-  <img alt="Fedora" title="Fedora" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fedora/fedora-original.svg" />
-  <img alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
-  <img alt="AWS" title="AWS" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" />  
-  <img alt="SQL" title="SQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
-  <img alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
-  <img alt="Blender" title="Blender" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" />
+  <img alt="Python" title="Python" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+  <img alt="Java" title="Java" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+  <img alt="Spring Boot" title="Spring Boot" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" />
+  <img alt="Pandas" title="Pandas" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />
+  <img alt="Streamlit" title="Streamlit" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" />
+  <img alt="SQLite" title="SQL / SQLite" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" />
+  <img alt="Node.js" title="Node.js" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />
+  <img alt="JavaScript" title="JavaScript" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />
+  <img alt="Git" title="Git" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+  <img alt="AWS" title="AWS" width="34px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" />
 </p>
 
 ---
 
-### 📊 Estatísticas
+### Estatísticas
 
 <p align="left">
-  <img alt="GitHub Stats" height="200" style="padding-right: 10px;" src="https://github-readme-stats.vercel.app/api?username=Lucas1362&show_icons=true&theme=cobalt&locale=pt-br" />
-  <img alt="Top Langs" height="200" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas1362&theme=cobalt&layout=compact&custom_title=Tecnologias&langs_count=9" />
+  <img alt="GitHub Stats" height="185" src="https://github-readme-stats.vercel.app/api?username=Lucas1362&show_icons=true&theme=cobalt&locale=pt-br" />
+  <img alt="Top Langs" height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas1362&theme=cobalt&layout=compact&custom_title=Linguagens&langs_count=8" />
 </p>
