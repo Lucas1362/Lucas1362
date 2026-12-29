@@ -1,4 +1,4 @@
-# Olá, eu sou o Jamerson Lucas 👋
+# Opa!!!!!! Eu sou o Lucas 👋
 
 **Desenvolvedor Júnior | Python • Java (Spring Boot) • Análise de Dados • IA aplicada**
 
