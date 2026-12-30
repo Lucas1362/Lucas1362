@@ -4,7 +4,6 @@
 
 Formado em **Análise e Desenvolvimento de Sistemas** (UNIASSELVI), pós-graduando em **Desenvolvimento de Sistemas com Java** e graduando em **Engenharia de Alimentos** (UFAPE). Atuo desde 2025 como **Monitor de Introdução à Programação na UFAPE** (Python e Java), apoiando estudantes nos fundamentos de algoritmos, lógica, depuração de código e automação possuo trabalhos apresentados no **V CID (2025)** e **VI CID (2026)**.
 
-Acredito em construir software útil com **fundamentos sólidos da linguagem** combinados ao uso inteligente de **Inteligência Artificial** como acelerador de produtividade.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/jamersonlucas/">
